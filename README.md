@@ -1,16 +1,54 @@
-## Hi there 👋
+Hi, I'm Adejoke Belo-Osagie
 
-<!--
-**Beloosagie-Ade/Beloosagie-Ade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mycology Researcher | Fungal Biology | Developing Bioinformatics Practitioner
 
-Here are some ideas to get you started:
+I am a mycology researcher with an M.Tech. in Botany (Mycology option) and a research background in fungal biology, entomopathogenic fungi and biological control.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My research interests include:
+
+Entomopathogenic fungi and insect–fungal interactions
+
+Fungal biology and plant pathology
+
+Plant–microbe interactions
+
+Biological control and integrated pest management
+
+Fungal identification and molecular mycology
+
+Fungal ITS sequence analysis and bioinformatics
+Research and Technical Skills
+
+Research: Fungal isolation, laboratory research, biological control studies and scientific writing.
+
+Molecular biology: Training in DNA extraction, PCR and gel electrophoresis.
+
+Bioinformatics: Python, Jupyter Notebook, FASTA sequence analysis and biological data visualisation.
+
+Tools: Git, GitHub and NCBI resources.
+
+Current Projects 
+
+Fungal ITS sequence Quality Checker and Visualizer
+
+Python-based fungal DNA sequence analysis
+
+Development of computational approaches for fungal research 
+
+Education 
+
+M.tech. Botany (Mycology)
+
+Federal University of Technology, Minna, Nigeria.
+
+B.Sc. Plant Science 
+
+Olabisi Onabanjo University, Ago-Iwoye, Nigeria.
+
+Research Interests 
+
+I am interested in research opportunities and collaborations in mycology, fungal molecular biology, plant pathology, biological control and fungal bioinformatics. 
+
+connect with me 
+
+GitHub: @Beloosagie-Ade
